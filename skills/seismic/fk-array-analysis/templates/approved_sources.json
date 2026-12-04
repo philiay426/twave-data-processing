@@ -1,0 +1,141 @@
+[
+  {
+    "id": "zhou_windows",
+    "source_relpath": "case/zhou_2021_test/1997-04-28_mw66-prince-edward/process_flow/4_fk_analysis/legacy_fk_reproduction/plot_fk_window_waveforms.py",
+    "source_sha256": "5dab0f60cc0c3682643bb511c69f4134a8948434b11d65c75cacf0f5445e699d",
+    "copy_file": "zhou_windows.py",
+    "copy_sha256": "4e58945a8bd1cc47346ff0d2eab1b15d244dc5423590e2b4124902ce13e3fd5f",
+    "adaptation": "CFG 时基、文案、到时短线和窗带深浅, 可选实际输入逐点校验, 保留面板版式",
+    "required": [
+      "HERE",
+      "GROUPS",
+      "W0",
+      "W1",
+      "MARGIN_S"
+    ]
+  },
+  {
+    "id": "mg_slowness",
+    "source_relpath": "case/Madagascar_raw/2013-08-17-mw62-southwest-indian-ridge/process_flow/3_fk_analysis/3_fk_results/plot_fkmap.py",
+    "source_sha256": "52afb2f23c678cdb40221b13d0f439c1825bcff91c4dc8b3ccaa44d2e05dda29",
+    "copy_file": "mg_slowness.py",
+    "copy_sha256": "27ba5902b16612f74537c782bb2f07db467f345049c1a4b36875078b0441da93",
+    "adaptation": "CFG 事件坐标与模式接口, 保留慢度与地图组合原版式",
+    "required": [
+      "HERE",
+      "FKDIR",
+      "FIGS",
+      "TMP",
+      "FIG_GROUP",
+      "LAYOUTS",
+      "SHOW_REF_BAZ"
+    ]
+  },
+  {
+    "id": "mg_map",
+    "source_relpath": "case/Madagascar_raw/2013-08-17-mw62-southwest-indian-ridge/process_flow/3_fk_analysis/2_station_groups/plot_subarray_map.py",
+    "source_sha256": "7e39c3ce9886f736195777bd1638e1d4edf0bbe70f149f528ce84ac3f8cd4cf6",
+    "copy_file": "mg_map.py",
+    "copy_sha256": "cd6f5b9083f3822a2004826f8ae71eac5d898e8ca2a6fbc15f7552f073aea8dc",
+    "adaptation": "CFG 事件坐标与图域; 可标选中和排除台、区分背景图例, 保留地图原版式",
+    "required": [
+      "HERE",
+      "FKDIR",
+      "EV",
+      "OUT_NAME",
+      "EVLA",
+      "EVLO",
+      "MECA_NP",
+      "MECA_MW",
+      "REG_L",
+      "REG_R",
+      "SEL_GROUPS",
+      "ALL_SEL",
+      "_envsel",
+      "DRAW_ISOBATH",
+      "ISO_GRID_L",
+      "ISO_GRID_R"
+    ]
+  },
+  {
+    "id": "zhou_slowness",
+    "source_relpath": "case/zhou_2021_test/1997-04-28_mw66-prince-edward/process_flow/4_fk_analysis/legacy_fk_reproduction/plot_own_fkmap.py",
+    "source_sha256": "925a0d6433ef1a918078812136899064d932bc574db2aeff8490bcd9227e8497",
+    "copy_file": "zhou_slowness.py",
+    "copy_sha256": "10ab99d41ed2fe5df8b72da6e894b4865702445f14bef2f33678743a0216b6a9",
+    "adaptation": "从实际 beam 网格取显示半宽, 可选逐面板理论点和简化注记, 保留双面板版式和色标",
+    "required": [
+      "HERE",
+      "OUT",
+      "PANELS",
+      "U_THEORY"
+    ]
+  },
+  {
+    "id": "zhou_combination",
+    "source_relpath": "case/zhou_2021_test/1997-04-28_mw66-prince-edward/process_flow/4_fk_analysis/legacy_fk_reproduction/plot_window_and_stations.py",
+    "source_sha256": "c1223b00a55c10357418faeffbe53dad35b3507ce83b5c6936e3ab2fc8bdf88a",
+    "copy_file": "zhou_combination.py",
+    "copy_sha256": "fc7639148e13702a8ef9545b8a1c088b1ddef59f1472dcbeeb302acd321e45da",
+    "adaptation": "CFG 波形纵轴文案接口, 原地图表波形组合版式不变",
+    "required": [
+      "HERE",
+      "DISK",
+      "GRD",
+      "EVENT",
+      "S",
+      "inp",
+      "TOPO_REGION",
+      "MAP_REGION",
+      "MAP_XTICKS",
+      "MAP_YTICKS",
+      "MAP_LABEL_XY",
+      "MAP_LABEL",
+      "MAP_TITLE",
+      "WAVE_XLABEL",
+      "STATION_SAC_GLOB"
+    ]
+  },
+  {
+    "id": "mg_chain",
+    "source_relpath": "case/Madagascar_raw/2013-08-17-mw62-southwest-indian-ridge/process_flow/3_fk_analysis/2_station_groups/plot_env_chain.py",
+    "source_sha256": "b1d4b34ea226f5de77662dd722d4fa4ee945f40a54db5a6455ad1547c5bc4142",
+    "copy_file": "mg_chain.py",
+    "copy_sha256": "4ff3c6b8905b7b02ce9b31eadc55ca29129d089742670ccdc522b41334898182",
+    "adaptation": "",
+    "required": [
+      "HERE",
+      "FKDIR",
+      "EV",
+      "GROUPS",
+      "COMPS",
+      "V_OCEAN",
+      "T_LAND",
+      "LP_HZ",
+      "SORT_BY_LAND",
+      "Y_MODE"
+    ]
+  },
+  {
+    "id": "zhou_chain",
+    "source_relpath": "case/zhou_2021_test/1997-04-28_mw66-prince-edward/process_flow/4_fk_analysis/legacy_fk_reproduction/plot_window_chain_G1G2.py",
+    "source_sha256": "9865f5cc6c58cc5e1070013b34ef6865135d4754f2d586771647399f2dcded6a",
+    "copy_file": "zhou_chain.py",
+    "copy_sha256": "760e92281fa9f855f4b71ef08a7efe6aa51123c198df28fb251a75c2fa488831",
+    "adaptation": "CFG 窗和文案, 可直接读取真实引擎样本; 上下排时轴均不随旧案例刻度扩窗",
+    "required": [
+      "HERE",
+      "CSV",
+      "STATION_SET",
+      "W0",
+      "W1",
+      "GRP",
+      "V_OCEAN",
+      "V_P",
+      "V_S",
+      "ENV_SMOOTH_S",
+      "LP_CUT",
+      "SAC_PATTERN"
+    ]
+  }
+]

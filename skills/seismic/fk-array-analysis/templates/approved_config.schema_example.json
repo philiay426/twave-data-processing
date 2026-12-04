@@ -1,0 +1,100 @@
+{
+  "output_root": "REQUIRED_NEW_OUTPUT_DIRECTORY",
+  "purpose": "REQUIRED_DESCRIPTION",
+  "environment": {
+    "TMPDIR": "REQUIRED_SCRATCH_DIRECTORY",
+    "PLOT_MODE": "final",
+    "FK_FIG_GROUP": "REQUIRED_GROUP"
+  },
+  "jobs": {
+    "zhou_windows": {
+      "HERE": "REQUIRED",
+      "GROUPS": "REQUIRED",
+      "W0": "REQUIRED",
+      "W1": "REQUIRED",
+      "MARGIN_S": "REQUIRED"
+    },
+    "mg_slowness": {
+      "HERE": "REQUIRED",
+      "FKDIR": "REQUIRED",
+      "FIG_GROUP": "REQUIRED",
+      "LAYOUTS": "REQUIRED",
+      "SHOW_REF_BAZ": "REQUIRED",
+      "__note": "HERE=3_fk_results, FKDIR=3_fk_analysis(或同层); 需该目录下有 her_cmap.txt"
+    },
+    "mg_map": {
+      "HERE": "REQUIRED",
+      "FKDIR": "REQUIRED",
+      "EV": "REQUIRED",
+      "OUT_NAME": "REQUIRED",
+      "EVLA": "REQUIRED",
+      "EVLO": "REQUIRED",
+      "MECA_NP": "REQUIRED",
+      "MECA_MW": "REQUIRED",
+      "REG_L": "REQUIRED",
+      "REG_R": "REQUIRED",
+      "SEL_GROUPS": "REQUIRED",
+      "ALL_SEL": "REQUIRED",
+      "_envsel": "REQUIRED",
+      "DRAW_ISOBATH": "REQUIRED",
+      "ISO_GRID_L": "REQUIRED",
+      "ISO_GRID_R": "REQUIRED",
+      "CSV": "OPTIONAL_override_stations_csv   # 台站表不在 <EV>/process_flow/1_station_distribution/ 时必须给"
+    },
+    "zhou_slowness": {
+      "HERE": "REQUIRED",
+      "PANELS": "REQUIRED",
+      "U_THEORY": "REQUIRED",
+      "BEAMS": "OPTIONAL_override_beam_dir"
+    },
+    "zhou_combination": {
+      "HERE": "REQUIRED",
+      "DISK": "REQUIRED",
+      "GRD": "REQUIRED",
+      "EVENT": "REQUIRED",
+      "S": "REQUIRED",
+      "inp": "REQUIRED",
+      "TOPO_REGION": "REQUIRED",
+      "MAP_REGION": "REQUIRED",
+      "MAP_XTICKS": "REQUIRED",
+      "MAP_YTICKS": "REQUIRED",
+      "MAP_LABEL_XY": "REQUIRED",
+      "MAP_LABEL": "REQUIRED",
+      "MAP_TITLE": "REQUIRED",
+      "WAVE_XLABEL": "REQUIRED",
+      "STATION_SAC_GLOB": "REQUIRED"
+    },
+    "mg_chain": {
+      "HERE": "REQUIRED",
+      "FKDIR": "REQUIRED",
+      "EV": "REQUIRED",
+      "GROUPS": "REQUIRED",
+      "COMPS": "REQUIRED",
+      "V_OCEAN": "REQUIRED",
+      "T_LAND": "REQUIRED",
+      "LP_HZ": "REQUIRED",
+      "SORT_BY_LAND": "REQUIRED",
+      "Y_MODE": "REQUIRED",
+      "CSV": "OPTIONAL_override_stations_csv"
+    },
+    "zhou_chain": {
+      "HERE": "REQUIRED",
+      "CSV": "REQUIRED",
+      "STATION_SET": "REQUIRED",
+      "W0": "REQUIRED",
+      "W1": "REQUIRED",
+      "GRP": "REQUIRED",
+      "V_OCEAN": "REQUIRED",
+      "V_P": "REQUIRED",
+      "V_S": "REQUIRED",
+      "ENV_SMOOTH_S": "REQUIRED",
+      "LP_CUT": "REQUIRED",
+      "SAC_PATTERN": "REQUIRED"
+    }
+  },
+  "source_set": "mixed_legacy",
+  "same_event_result": false,
+  "input_manifest": [
+    "<本批实际读取的输入文件, 逐条列绝对路径>"
+  ]
+}
